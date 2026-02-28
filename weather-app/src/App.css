@@ -1,0 +1,12 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding-bottom: 40px;
+}
+
+/* 반응형 조정 */
+@media (max-width: 600px) {
+  .App {
+    padding: 10px;
+  }
+}
